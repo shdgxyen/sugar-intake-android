@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">衡食</string>
+    <string name="app_tagline">食品糖含量、糖种类与预计吸收记录</string>
+    <string name="select_group_title">先选择适合你的记录模式</string>
+    <string name="select_group_subtitle">人群模式只调整提示重点，所有食品数值都来自你提供的本地数据库。</string>
+    <string name="continue_text">开始记录</string>
+    <string name="medical_notice">预计可能吸收量是数据库系数换算值，不能代替血糖检测或医生建议。</string>
+    <string name="save_profile">保存设置</string>
+    <string name="save_changes">保存修改</string>
+    <string name="food_database">食品糖数据库</string>
+    <string name="add_meal">记录食品</string>
+    <string name="edit_profile">人群设置</string>
+</resources>

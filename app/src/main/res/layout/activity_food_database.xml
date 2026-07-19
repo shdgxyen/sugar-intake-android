@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/background" android:orientation="vertical"
+    android:paddingLeft="20dp" android:paddingTop="18dp" android:paddingRight="20dp" android:paddingBottom="12dp">
+
+    <TextView android:id="@+id/foodDatabaseBack" android:layout_width="wrap_content" android:layout_height="44dp" android:gravity="center_vertical" android:text="‹  返回" android:textColor="@color/primary" android:textSize="16sp" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView style="@style/Text.Title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="食品糖数据库" />
+            <TextView style="@style/Text.Body" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:text="食品可包含多个糖种类" />
+        </LinearLayout>
+        <Button android:id="@+id/addFoodButton" style="@style/Button.Primary" android:layout_width="94dp" android:layout_height="48dp" android:text="＋ 新增" android:textSize="14sp" />
+    </LinearLayout>
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:background="@drawable/bg_button_secondary" android:padding="12dp" android:text="Excel 食品数据库：等待提供。当前不预置、不猜测任何食品糖含量或吸收率。" android:textColor="@color/primary_dark" android:textSize="12sp" />
+    <EditText android:id="@+id/searchFoodInput" style="@style/Input.Field" android:layout_width="match_parent" android:layout_height="50dp" android:layout_marginTop="12dp" android:hint="搜索食品、分类或糖种类" android:imeOptions="actionSearch" android:inputType="text" android:singleLine="true" />
+    <TextView android:id="@+id/foodCountText" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="共 0 条" android:textColor="@color/text_secondary" android:textSize="12sp" />
+    <TextView android:id="@+id/foodEmptyText" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:background="@drawable/bg_card" android:gravity="center" android:padding="28dp" android:text="食品数据库目前为空\n\n收到 Excel 后会将真实食品、糖种类、含量和吸收系数导入这里。" android:textColor="@color/text_secondary" android:textSize="14sp" />
+    <ListView android:id="@+id/foodList" android:layout_width="match_parent" android:layout_height="0dp" android:layout_marginTop="4dp" android:layout_weight="1" android:clipToPadding="false" android:divider="@android:color/transparent" android:dividerHeight="8dp" android:paddingBottom="8dp" />
+</LinearLayout>

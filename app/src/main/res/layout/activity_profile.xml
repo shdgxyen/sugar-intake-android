@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/background" android:orientation="vertical" android:padding="22dp">
+    <TextView android:id="@+id/profileBack" android:layout_width="wrap_content" android:layout_height="48dp" android:gravity="center_vertical" android:text="‹  返回" android:textColor="@color/primary" android:textSize="16sp" />
+    <TextView style="@style/Text.Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="人群设置" />
+    <TextView style="@style/Text.Body" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="人群类型只会调整记录提示，不会自行改变食品数据库数值或生成医疗控制目标。" />
+    <TextView style="@style/Text.Body" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:text="当前人群" />
+    <Spinner android:id="@+id/groupSpinner" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="6dp" android:background="@drawable/bg_input" android:paddingLeft="12dp" android:paddingRight="12dp" />
+    <TextView style="@style/Text.Body" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:background="@drawable/bg_card" android:padding="14dp" android:text="本应用记录食品含有多少糖，以及根据数据库吸收系数换算出的可能吸收量。它不能代替血糖检测、糖耐量检查或医嘱。" android:textSize="12sp" />
+    <Button android:id="@+id/saveProfileButton" style="@style/Button.Primary" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="保存设置" />
+</LinearLayout>

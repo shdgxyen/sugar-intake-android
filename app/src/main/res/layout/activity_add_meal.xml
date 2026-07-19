@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/background" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="22dp">
+        <TextView android:id="@+id/addMealBack" android:layout_width="wrap_content" android:layout_height="48dp" android:gravity="center_vertical" android:text="‹  返回" android:textColor="@color/primary" android:textSize="16sp" />
+        <TextView style="@style/Text.Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="记录食品" />
+        <TextView style="@style/Text.Body" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="选择食品并填写食用重量，应用只按照数据库中的糖含量和吸收系数换算。" />
+
+        <TextView style="@style/Text.Body" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:text="餐次" />
+        <Spinner android:id="@+id/mealTypeSpinner" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="6dp" android:background="@drawable/bg_input" android:paddingLeft="12dp" android:paddingRight="12dp" />
+        <TextView style="@style/Text.Body" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="食品" />
+        <Spinner android:id="@+id/foodSpinner" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="6dp" android:background="@drawable/bg_input" android:paddingLeft="12dp" android:paddingRight="12dp" />
+        <TextView style="@style/Text.Body" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="食用重量（克）" />
+        <EditText android:id="@+id/gramsInput" style="@style/Input.Field" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="6dp" android:hint="100" android:inputType="numberDecimal" android:maxLength="7" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:background="@drawable/bg_card_primary" android:orientation="vertical" android:padding="18dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="食品所含糖总量" android:textColor="#D6EEE6" android:textSize="13sp" />
+            <TextView android:id="@+id/mealSugarPreview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="0.00 克" android:textColor="@android:color/white" android:textSize="30sp" android:textStyle="bold" />
+            <TextView android:id="@+id/mealAbsorbedPreview" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="预计可能吸收：0.00 克" android:textColor="#D6EEE6" android:textSize="14sp" />
+            <TextView android:id="@+id/mealTypesPreview" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="暂无糖种类数据" android:textColor="#D6EEE6" android:textSize="12sp" />
+        </LinearLayout>
+
+        <TextView style="@style/Text.Body" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="“预计可能吸收量”只是数据库系数换算值，不等同于人体实际血糖变化或医学检测结果。" android:textSize="12sp" />
+        <Button android:id="@+id/saveMealButton" style="@style/Button.Primary" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:text="保存记录" />
+    </LinearLayout>
+</ScrollView>

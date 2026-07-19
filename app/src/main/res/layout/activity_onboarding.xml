@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingLeft="22dp"
+        android:paddingTop="28dp"
+        android:paddingRight="22dp"
+        android:paddingBottom="28dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_badge"
+            android:text="衡食 · 食品糖记录 · 全程本地"
+            android:textColor="@color/primary_dark"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <TextView
+            style="@style/Text.Title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="@string/select_group_title" />
+
+        <TextView
+            style="@style/Text.Body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/select_group_subtitle" />
+
+        <RadioGroup
+            android:id="@+id/groupChoices"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/groupGeneral"
+                style="@style/GroupChoice"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:text="日常健康\n记录食品糖含量、糖种类和预计吸收量" />
+
+            <RadioButton
+                android:id="@+id/groupFitness"
+                style="@style/GroupChoice"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="健身人群\n观察训练饮食中的糖来源与糖种类" />
+
+            <RadioButton
+                android:id="@+id/groupDiabetes"
+                style="@style/GroupChoice"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="糖尿病患者\n重点查看每餐糖组成与预计吸收量" />
+
+            <RadioButton
+                android:id="@+id/groupPregnant"
+                style="@style/GroupChoice"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="孕期人群\n记录食品糖组成，不生成医疗控制目标" />
+
+            <RadioButton
+                android:id="@+id/groupLactation"
+                style="@style/GroupChoice"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="哺乳期人群\n观察日常饮食中的糖来源" />
+
+            <RadioButton
+                android:id="@+id/groupSenior"
+                style="@style/GroupChoice"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="中老年人群\n清晰记录食品糖含量与糖种类" />
+        </RadioGroup>
+
+        <TextView
+            style="@style/Text.Body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_card"
+            android:padding="14dp"
+            android:text="食品所含糖量和预计吸收量均来自本地数据库。预计值不等于实际人体吸收、血糖变化或医疗检测结果。"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/continueButton"
+            style="@style/Button.Primary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="开始记录" />
+    </LinearLayout>
+</ScrollView>
